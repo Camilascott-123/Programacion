@@ -21,8 +21,6 @@ if mayor % 2 != 0:
 else:
     print(mayor, "es par")
 
-print("Comprobando si es múltiplo de 5...")
-
 if mayor % 5 == 0:
     print(mayor, "es múltiplo de 5")
 
