@@ -2,7 +2,7 @@
 # Ejercicios de Programación
 
 **Alumna:** Camila Scott  
-**Ciclo formativo:** CFGS Desarrollo de Aplicaciones Web (DAW)
+**Ciclo formativo:** Desarrollo de Aplicaciones Web (DAW)
 
 ## Contenido del repositorio
 
