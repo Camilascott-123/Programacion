@@ -9,7 +9,7 @@
 | Carpeta | Contenido |
 |---|---|
 | UT01/ | Ejercicios de programación de la unidad 1. |
-| UT02/ | Ejercicios de programación de la unidad 2. |
+| UT02/ | Ejercicios de programación de la unidad 2 y ejercicios prácticos adicionales. |
 
 También se incluye `main.py` en la raíz del proyecto.
 
