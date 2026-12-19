@@ -35,3 +35,8 @@ python UT01/UT01_A02.py
 ```
 
 El entorno virtual `.venv` no se incluye en el repositorio porque se puede crear nuevamente en cada equipo.
+
+## Control de versiones
+
+Este repositorio se utiliza para almacenar y mantener
+las actividades del módulo de Programación durante el curso.
