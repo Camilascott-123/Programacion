@@ -3,6 +3,10 @@
 #PARTE A
 n = int(input("n: "))
 
+while n <= 0:
+    print("Error: el número debe ser positivo.")
+    n = int(input("n: "))
+
 contador = 2
 suma = 0
 
