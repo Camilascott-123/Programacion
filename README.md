@@ -40,3 +40,8 @@ El entorno virtual `.venv` no se incluye en el repositorio porque se puede crear
 
 Este repositorio se utiliza para almacenar y mantener
 las actividades del módulo de Programación durante el curso.
+
+## Trabajo colaborativo
+
+El repositorio permite compartir ejercicios,
+realizar mejoras y colaborar mediante GitHub.
